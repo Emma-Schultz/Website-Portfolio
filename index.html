@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Emma Schultz</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -47,14 +47,13 @@
     </nav>
 
     <nav class="mobileMenu">
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
         <div class="mobile-bar">
             <a href="#" class="mobile-logo-link">
                 <img src="images/logo.png" alt="Logo" class="mobile-logo">
             </a>
-            <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">&#9776;</label>
+            <button class="hamburger" id="menu-button" aria-label="Toggle Menu">&#9776;</button>
         </div>
-        <ul class="mobile-links">
+        <ul class="mobile-links" id="mobile-menu">
             <li><a href="#about">ABOUT</a></li>
             <li><a href="#skills">SKILLS</a></li>
             <li><a href="#projects">PROJECTS</a></li>
@@ -98,17 +97,17 @@
                 <div class="project-scroller">
                     <article class="project-slide" id="project-1">
                         <img src="images/Simple_RPG.png" alt="Project 1">
-                        <h3 class="project-title">Project 1</h3>
+                        <h3 class="project-title">RPG Project</h3>
                         <p class="project-desc">A simple RPG map with a character you can move and an item you can obtain.</p>
                     </article>
                     <article class="project-slide" id="project-2">
                         <img src="images/Auto_Insurance.png" alt="Project 2">
-                        <h3 class="project-title">Project 2</h3>
+                        <h3 class="project-title">Auto Insurance Project</h3>
                         <p class="project-desc">Calculates cost of auto insurance based on age, gender, and cost of car.</p>
                     </article>
                     <article class="project-slide" id="project-3">
                         <img src="images/Rock_Paper_Scissors.png" alt="Project 3">
-                        <h3 class="project-title">Project 3</h3>
+                        <h3 class="project-title">Rock, Paper, Scissors Project</h3>
                         <p class="project-desc">Rock, paper, scissors against the computer!</p>
                     </article>
                 </div>
@@ -151,6 +150,7 @@
                 <div class="footer-links">
                     <a href="https://github.com/Emma-Schultz">GitHub!</a>
                     <a href="emmals896912@outlook.com">Email me!</a>
+                    <a href="images/Resume_EmmaSchultz.pdf" download>Resume!</a>
                 </div>
                 <a href="#" class="back-to-top">&uarr; Back to Top</a>
             </div>
@@ -161,4 +161,13 @@
         </footer>
 
         </html>
+
+    <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('active');
+    });
+    </script>
+
 </body>

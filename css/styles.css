@@ -421,11 +421,11 @@ main section:nth-of-type(even) {
 }
 
 .hamburger {
+    background: none;
+    border: none;
     font-size: 1.8rem;
-    font-weight: bold;
     color: #1a1a2e;
     cursor: pointer;
-    user-select: none;
 }
 
 .mobile-links {
@@ -433,12 +433,13 @@ main section:nth-of-type(even) {
     flex-direction: column;
     list-style: none;
     margin: 0;
-    padding: 10px 0 16px;
+    padding: 10px 16px;
     text-align: center;
+    background: rgb(240, 240, 252);
     border-top: 1px solid rgba(109, 68, 235, 0.3);
 }
 
-.mobile-links le {
+.mobile-links li {
     padding: 10px 0;
 }
 
@@ -448,7 +449,7 @@ main section:nth-of-type(even) {
     color: #1a1a2e;
 }
 
-.menu-toggle:checked ~ .mobile-links {
+.mobile-links.active {
     display: flex;
 }
 
